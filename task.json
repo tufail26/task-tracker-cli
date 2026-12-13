@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "description": "Learn JavaScript",
+    "status": "todo"
+  },
+  {
+    "id": 2,
+    "description": "Learn Java",
+    "status": "done"
+  },
+  {
+    "id": 3,
+    "description": "Learn Python",
+    "status": "todo",
+    "createdAt": "2026-12-13T21:56:45.584Z",
+    "updatedAt": "2026-12-13T21:56:45.594Z"
+  },
+  {
+    "id": 4,
+    "description": "Learn Python",
+    "status": "todo",
+    "createdAt": "2026-12-13T22:01:07.804Z",
+    "updatedAt": "2026-12-13T22:01:07.805Z"
+  },
+  {
+    "id": 5,
+    "description": "lean down",
+    "status": "todo",
+    "createdAt": "2026-12-13T22:12:15.120Z",
+    "updatedAt": "2026-12-13T22:12:15.132Z"
+  },
+  {
+    "id": 6,
+    "description": "lern go",
+    "status": "todo",
+    "createdAt": "2026-12-13T22:27:09.504Z",
+    "updatedAt": "2026-12-13T22:27:09.505Z"
+  }
+]

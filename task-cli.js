@@ -33,7 +33,7 @@ function addTask(description) {
     };
     tasks.push(newTask);
     saveTasksToFile();
-    console.log(`Task added successfully (ID:${nextId})`);
+    console.log(`Task added successfully (ID: ${nextId})`);
     
 }
 
@@ -116,16 +116,16 @@ function addTask(description) {
 
         // list tasks by status
 
-        function listByStatus(Status) {;
+        function listByStatus(status) {
 
-            if (!["todo", "in-progress", "done"].includes(Status)) {
-                console.log("Invalid status. Please use 'todo', 'in-progress', or 'done'.");
+            if (!["todo", "in-progress", "done"].includes(status)) {
+                console.log("Invalid command. Please use 'todo', 'in-progress', or 'done'.");
                 return;
             }
         
-            const filteredTasks = tasks.filter(task => task.status === Status);
+            const filteredTasks = tasks.filter(task => task.status === status);
             if(filteredTasks.length === 0){
-                console.log(`No tasks found with status: ${Status}`);
+                console.log(`No tasks found with status: ${status}`);
                 return;
             }
             filteredTasks.forEach(task => {

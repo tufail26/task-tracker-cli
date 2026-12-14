@@ -218,7 +218,7 @@ Possible enhancements:
 
 GitHub: [@tufail26](https://github.com/tufail26)
 
-## Project Link
+## Project URL
 
 [Task Tracker CLI – GitHub Repository](https://github.com/tufail26/task-tracker-cli)
 

@@ -1,40 +1,37 @@
 [
   {
     "id": 1,
-    "description": "Learn JavaScript",
-    "status": "todo"
+    "description": "learn maths and coding",
+    "status": "todo",
+    "createdAt": "2026-12-14T21:31:57.472Z",
+    "updatedAt": "2026-12-14T21:34:12.456Z"
   },
   {
     "id": 2,
-    "description": "Learn Java",
-    "status": "done"
+    "description": "learn science",
+    "status": "todo",
+    "createdAt": "2026-12-14T21:32:14.106Z",
+    "updatedAt": "2026-12-14T21:32:14.106Z"
   },
   {
     "id": 3,
-    "description": "Learn Python",
+    "description": "learn english",
     "status": "todo",
-    "createdAt": "2026-12-13T21:56:45.584Z",
-    "updatedAt": "2026-12-13T21:56:45.594Z"
+    "createdAt": "2026-12-14T21:32:26.686Z",
+    "updatedAt": "2026-12-14T21:32:26.687Z"
   },
   {
     "id": 4,
-    "description": "Learn Python",
+    "description": "learn hindi",
     "status": "todo",
-    "createdAt": "2026-12-13T22:01:07.804Z",
-    "updatedAt": "2026-12-13T22:01:07.805Z"
+    "createdAt": "2026-12-14T21:32:35.516Z",
+    "updatedAt": "2026-12-14T21:32:35.516Z"
   },
   {
     "id": 5,
-    "description": "lean down",
+    "description": "learn java",
     "status": "todo",
-    "createdAt": "2026-12-13T22:12:15.120Z",
-    "updatedAt": "2026-12-13T22:12:15.132Z"
-  },
-  {
-    "id": 6,
-    "description": "lern go",
-    "status": "todo",
-    "createdAt": "2026-12-13T22:27:09.504Z",
-    "updatedAt": "2026-12-13T22:27:09.505Z"
+    "createdAt": "2026-12-14T21:41:03.269Z",
+    "updatedAt": "2026-12-14T21:41:03.269Z"
   }
 ]
